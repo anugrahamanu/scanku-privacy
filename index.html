@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — ScanKu</title>
+  <style>
+    :root {
+      --primary: #0F294A;
+      --accent: #2563EB;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0F294A, #1E4073);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.4px;
+    }
+    header p {
+      margin: 0;
+      color: #CBD5E1;
+      font-size: 14px;
+    }
+    main {
+      max-width: 780px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 30px rgba(15, 41, 74, 0.06);
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li { color: #334155; font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #EEF3F9;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 0 16px 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kebijakan Privasi — ScanKu</h1>
+    <p>Package ID: id.scanku.scanku &bull; Terakhir diperbarui: 18 Desember 2026</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <span class="badge">100% Offline-First &bull; Tanpa Login &bull; Tanpa Cloud</span>
+
+      <h2>1. Data yang Kami Kumpulkan</h2>
+      <p>
+        <strong>ScanKu tidak mengumpulkan, mengirim, menyimpan, atau menjual data pribadi Anda ke server mana pun.</strong>
+        Tidak ada pendaftaran akun, tidak ada login, dan tidak ada sinkronisasi cloud otomatis.
+        Seluruh hasil pindaian, gambar, file PDF, teks OCR, watermark, dan pengaturan disimpan
+        <strong>hanya secara lokal di penyimpanan internal perangkat Anda</strong>.
+      </p>
+
+      <h2>2. Izin Perangkat yang Digunakan</h2>
+      <ul>
+        <li><strong>Kamera (<code>android.permission.CAMERA</code>):</strong> Digunakan hanya untuk memindai dokumen dan kartu identitas (KTP/SIM) serta mendeteksi tepi kertas secara lokal menggunakan OpenCV.</li>
+        <li><strong>Biometrik / Kunci Layar (<code>android.permission.USE_BIOMETRIC</code>):</strong> Bersifat opsional dan hanya aktif jika Anda menyalakan fitur <em>Kunci Aplikasi (Sidik Jari / PIN)</em> di Pengaturan. Verifikasi dilakukan langsung oleh sistem Android; ScanKu tidak pernah membaca atau menyimpan data sidik jari maupun PIN Anda.</li>
+        <li><strong>Pemilih Foto Galeri (Android Photo Picker):</strong> Hanya digunakan ketika Anda secara manual menekan <em>Import Galeri</em> untuk memilih foto yang ingin dipindai.</li>
+      </ul>
+
+      <h2>3. Pemrosesan Gambar &amp; OCR Offline</h2>
+      <p>
+        Seluruh pemrosesan komputer visi (deteksi tepi, pemotongan, pelurusan perspektif, filter warna,
+        penggabungan KTP A4, kompresi PDF) dan pengenalan teks (<strong>OCR</strong> melalui Google ML Kit
+        <em>on-device</em>) berjalan sepenuhnya di perangkat Anda tanpa memerlukan koneksi internet.
+      </p>
+
+      <h2>4. Berbagi Dokumen</h2>
+      <p>
+        Dokumen Anda hanya dibagikan ke aplikasi pihak ketiga (seperti WhatsApp, Google Drive, atau Email)
+        apabila Anda secara sadar menekan tombol <strong>Bagikan</strong> dan memilih aplikasi tujuan melalui
+        dialog berbagi bawaan Android.
+      </p>
+
+      <h2>5. Penyimpanan &amp; Penghapusan Data</h2>
+      <ul>
+        <li>Anda dapat menghapus dokumen, folder, maupun cache sementara kapan saja langsung dari dalam aplikasi.</li>
+        <li>Mencopot pemasangan (<em>uninstall</em>) ScanKu akan menghapus seluruh dokumen dan pengaturan yang tersimpan di penyimpanan internal aplikasi.</li>
+      </ul>
+
+      <h2>6. Pembelian Dalam Aplikasi (In-App Purchase)</h2>
+      <p>
+        Pembelian fitur <strong>ScanKu Pro</strong> (<code>scanku_pro_lifetime</code>) diproses sepenuhnya
+        oleh <strong>Google Play Billing</strong>. ScanKu tidak pernah mengakses atau menyimpan informasi kartu
+        kredit, rekening bank, maupun detail pembayaran Anda.
+      </p>
+
+      <h2>7. Privasi Anak-Anak</h2>
+      <p>
+        ScanKu tidak secara khusus ditujukan untuk anak-anak di bawah usia 13 tahun dan tidak mengumpulkan
+        informasi pribadi apa pun dari pengguna dari segala usia.
+      </p>
+
+      <h2>8. Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kebijakan Privasi ini dapat diperbarui sewaktu-waktu apabila terdapat penambahan fitur baru.
+        Setiap perubahan akan ditampilkan pada halaman ini dengan tanggal pembaruan terbaru.
+      </p>
+
+      <h2>9. Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi pengembang ScanKu
+        melalui informasi kontak resmi yang tercantum di halaman Google Play Store ScanKu.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 ScanKu. Seluruh hak cipta dilindungi.
+  </footer>
+</body>
+</html>
